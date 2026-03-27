@@ -1,0 +1,102 @@
+.prov {
+    position: relative;
+    overflow: hidden;
+    @include adaptiveClamp(padding-top, 253.5, 25.3);
+    padding-bottom: rem(10);
+
+
+    @media(max-width:575px){
+        padding-bottom: rem(23);
+    }
+
+    .about__fon::before {
+        background: rgb(0, 0, 0, 0.25);
+    }
+
+    &__container {
+        position: relative;
+        z-index: 1;
+    }
+
+
+    .about {
+        
+
+		&__fon {
+		}
+
+		&__row {
+            @include adaptiveClamp(margin-bottom, 187, 100);
+            @media(max-width:1100px){
+                flex-direction: column;
+            }
+		}
+
+		&__title {
+            color: var(--white-color);
+            @include adaptiveClamp(font-size, 68, 32);
+		}
+
+		&__right {
+		}
+
+		&__r-text {
+            // @include adaptiveClamp(margin-bottom, 5, 4);
+            margin-bottom: unset;
+            display: flex;
+            flex-direction: column;
+            @include adaptiveClamp(gap, 24, 16);
+            color: var(--white-color);
+            margin-left: auto;
+            
+            @media(min-width:1401px){
+                max-width: 100% !important;
+            }
+            @media(max-width:1400px){
+                @include adaptiveClamp(max-width, 450, 320);
+            }
+		}
+    }
+
+    &__items {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: rem(10);
+
+        @media(max-width:1024px){
+            grid-template-columns: 1fr 1fr;
+        }
+        @media(max-width:575px){
+            gap: rem(8);
+        }
+
+        
+    }
+
+
+    &__item {
+        @include adaptiveClamp(padding-top, 15, 10);
+        @include adaptiveClamp(padding-left, 25, 15);
+        @include adaptiveClamp(padding-bottom, 15, 10);
+        @include adaptiveClamp(padding-right, 25, 15);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.65);
+    }
+
+    &__item-num {
+        letter-spacing: -0.05em;
+        @include adaptiveClamp(font-size, 68, 32);
+        text-transform: uppercase;
+        margin-bottom: rem(10);
+    }
+
+    &__item-text {
+        color: rgb(20, 20, 20,  0.8);
+        text-transform: uppercase;
+        @include adaptiveClamp(font-size, 14, 10);
+        line-height: 129%;
+    }
+}
+
+

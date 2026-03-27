@@ -1,0 +1,79 @@
+.qual {
+
+    &__body {
+        position: relative;
+        @include adaptiveClamp(padding-top, 460, 260);
+        @include adaptiveClamp(padding-bottom, 520, 250);
+        background: var(--black-color);
+        overflow: hidden;
+    }
+
+    &__fon {
+        z-index: 1;
+        opacity: 0.12;
+    }
+
+    &__container {
+    }
+
+    &__title {
+        position: relative;
+        z-index: 3;
+        color: var(--white-color);
+        @include adaptiveClamp(max-width, 1000, 500);
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        @include adaptiveClamp(font-size, 68, 32);
+    }
+
+    &__img {
+        position: absolute;
+        z-index: 2;
+        img {
+            width: 100%;
+        }
+        
+        &._1 {
+            @include adaptiveClamp(width, 499, 174);
+            @include adaptiveClamp(top, -54.6, -10);
+            @include adaptiveClamp(right, 264.6, 0);
+
+            aspect-ratio: 499 / 322;
+        }
+
+        &._2 {
+            @include adaptiveClamp(width, 512, 182);
+            @include adaptiveClamp(top, 144.6, 105);
+            @include adaptiveClamp(left, -102.4, -32);
+
+            aspect-ratio: 512 / 341;
+        }
+
+        &._3 {
+            @include adaptiveClamp(width, 499, 166.5);
+            @include adaptiveClamp(right, 75.7, 0);
+            @include adaptiveClamp(bottom, 199.6, -5);
+
+            aspect-ratio: 499 / 333;;
+            @media(max-width:575px){
+                right: unset !important;
+                left: rem(-5);
+            }
+        }
+
+        &._4 {
+            @include adaptiveClamp(width, 512, 174);
+            @include adaptiveClamp(left, 134.8, 0);
+            bottom: rem(90);
+
+            aspect-ratio: 512 / 341;
+            @media(max-width:575px){
+                left: unset !important;
+                right: rem(21);
+            }
+        }
+    }
+}
+.bs-title {
+}

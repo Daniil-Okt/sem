@@ -1,0 +1,104 @@
+<div class="bond pt-sec" id="bond">
+    <div class="bond__content">
+        <div class="bond__fon  pos-ab-cover">
+            <picture class="lazy">
+                <source media="(max-width: 575px)" data-srcset="@img/bond/bond-fon-mob.png">
+                <img loading="lazy"  data-src="@img/bond/bond-fon.png" alt="">
+            </picture>
+        </div>
+
+
+        <div class="bond__container">
+            <div class="bond__row">
+                <div class="bond__left">
+                    <div class="bond__items">
+                        <div class="bond__item">
+                            <div class="bond__item-num">
+                                [ 01 ]
+                            </div>
+                            <div class="bond__item-text">
+                                Получить предварительный расчет стоимости обслуживания
+                            </div>
+                        </div>
+                        <div class="bond__item">
+                            <div class="bond__item-num">
+                                [ 02 ]
+                            </div>
+                            <div class="bond__item-text">
+                                Узнать сроки реагирования и формат работы на вашем объекте
+                            </div>
+                        </div>
+                        <div class="bond__item">
+                            <div class="bond__item-num">
+                                [ 03 ]
+                            </div>
+                            <div class="bond__item-text">
+                                Задать технические  вопросы специалисту
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bond__right">
+                    <form action="#" class="bond__form form">
+                        <h2 class="form__title">
+                            Передайте эксплуатацию инженерных систем профессионалам — уберите риски из ежедневной работы объекта
+                        </h2>
+                        <div class="form__row">
+                            <div class="form__item-row">
+                                <div class="form__item item-input">
+                                    <label class="item-input__label">Имя</label>
+                                    <input type="text" name="name" placeholder="Имя" class="item-input__input _req">
+                                </div>
+                                <div class="form__item item-input">
+                                    <label class="item-input__label">Телефон</label>
+                                    <input type="text" name="phone" placeholder="+7 (888) 888-68-88" class="item-input__input _req _obligat tel">
+                                </div>
+                            </div>
+                            <div class="form__item item-input">
+                                <label class="item-input__label">Тип объекта</label>
+                                <input type="text" name="object" placeholder="Тип объекта" class="item-input__input _req _obligat">
+                            </div>
+
+
+                            <div class="form__item-row">
+                                <div class="form__item item-input">
+                                    <label class="item-input__label">Локация</label>
+                                    <input type="text" name="location" placeholder="Локация" class="item-input__input _req">
+                                </div>
+                                <div class="form__item item-input">
+                                    <label class="item-input__label">Требуемый срок</label>
+                                    <input type="text" name="term" placeholder="Требуемый срок" class="item-input__input _req">
+                                </div>
+                            </div>
+
+                            <div class="form__item-row">
+                                <div class="form__item item-input">
+                                    <label class="item-input__label">Старт работ</label>
+                                    <input type="date" name="start-date" placeholder="дд/мм/гггг" class="item-input__input js-date-start">
+                                </div>
+                                <div class="form__item item-input">
+                                    <label class="item-input__label">Окончание работ</label>
+                                    <input type="date" name="end-date" placeholder="дд/мм/гггг" class="item-input__input js-date-end">
+                                </div>
+                            </div>
+
+                            <div class="form__item item-input">
+                                <label class="item-input__label">Сообщение</label>
+                                <textarea name="message" placeholder="Напишите Ваши комментарии" class="item-input__input"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="form__btn">Отправить заявку</button>
+
+                        <label class="check-politic">
+                            <input type="checkbox" name="politic" class="check-politic__input _req _obligat">
+                            <span class="check-politic__icon"></span>
+                            <span class="check-politic__text">Я согласен с политикой конфиденциальности и даю согласие на обработку персональных данных.</span>
+                        </label>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>

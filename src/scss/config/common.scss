@@ -1,0 +1,182 @@
+// Заголовки, общие БЄМ блоки и проче...
+
+html {
+    @include adaptiveClamp(scroll-padding-top, 80, 68); 
+
+    scroll-padding-top: rem(70);
+
+    @media(max-width:1024px){
+        scroll-padding-top: rem(50);
+    }
+}
+
+
+
+.pt-sec {
+    @include adaptiveClamp(padding-top, 90, 65);
+
+
+}
+
+.btn {
+    @include adaptiveClamp(font-size, 13, 10);
+    padding-left: rem(20);
+    padding-right: rem(20);
+    @include adaptiveClamp(padding-top, 16.5, 14.5);
+    @include adaptiveClamp(padding-bottom, 16.5, 14.5);
+    text-transform: uppercase;
+    color: var(--white-color);
+    border: rem(1) solid var(--white-color);
+    border-radius: rem(54);
+    transition: all 0.3s ease  0s;
+    cursor: pointer;
+    font-weight: 700;
+
+    @media(min-width:769px){
+        &:hover {
+            transform: scale(1.02);
+        }
+    }
+
+    &:active {
+        transform: scale(0.96);
+    }
+
+    &.orange {
+        border-color: var(--orange-color);
+        background-color: var(--orange-color);
+
+        
+        @media(min-width:1025px){
+            &:hover {
+                border-color: #f04000;
+                background-color: #f04000;
+            }
+        }
+    }
+
+    &.black {
+        border-color: rgba(20, 20, 20, 0.45);
+        color: var(--black-color);
+
+        @media(min-width:1025px){
+            &:hover {
+                border-color: var(--black-color);
+                background-color: var(--black-color);
+                color: var(--white-color);
+            }
+        }
+    }
+
+    &.white {
+        border-color: var(--white-color);
+        color: var(--white-color);
+
+        @media(min-width:1025px){
+            &:hover {
+                border-color: var(--white-color);
+                background-color: var(--white-color);
+                color: var(--black-color);
+            }
+        }
+    }
+
+}
+
+.t-orange {
+    color: var(--orange-color);
+}
+.bs-title {
+    font-weight: 500;
+    @include adaptiveClamp(font-size, 68, 34);
+    line-height: 100%;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+    
+    @media(max-width:768px){
+        text-align: center;
+    }
+    @media(max-width:450px){
+        letter-spacing: -0.09em;
+    }
+
+
+
+    &.m-b {
+        margin-bottom: rem(24);
+    }
+}
+.bs-head {
+    &._grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: rem(20);
+
+        @media(max-width:768px){
+            gap: rem(12);
+            grid-template-columns: 1fr;
+        }
+    }
+
+
+    &__left {
+        width: 100%;
+        @include adaptiveClamp(font-size, 20, 14);
+        display: flex;
+        gap: rem(6);
+        align-items: start;
+        text-transform: uppercase;
+        
+
+
+        &.br-bot {
+            padding-bottom: rem(12);
+            margin-bottom: rem(12);
+            border-bottom: 1px solid #EBEBEB;
+
+            @media(min-width:769px){
+                ._grid & {
+                    border: none;
+                    margin-bottom: 0;
+                    padding-bottom: 0;
+                }
+            }
+        }
+    }
+
+    &__right {
+        grid-column: span 2;
+    }
+}
+
+
+.bs-text {
+    @include adaptiveClamp(font-size, 18, 14);
+    color: var(--gray-color);
+    line-height: 146%;
+    letter-spacing: -0.02em;
+
+    @media(max-width:575px){
+        line-height: 114%;  
+    }
+
+    .bs-head & {
+        @media(max-width:768px){
+            text-align: center;
+        }
+    }
+}
+
+
+form {
+    &.unlock button {
+        opacity: 1;
+        pointer-events: all;
+        cursor: pointer;
+    }
+    button {
+        opacity: 0.7;
+        cursor: no-drop;
+        pointer-events: none;
+    }
+}

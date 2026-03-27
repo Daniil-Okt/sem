@@ -1,0 +1,69 @@
+<div class="popup popup-form" data-popup="popup-form" data-close-overlay>
+    <div class="popup__wrapper" data-close-overlay>
+        <div class="popup__content">
+            <button class="popup__close button-close" type="button">
+                <img class="lazy" loading="lazy" data-src="@img/icon-close.svg" alt="">
+            </button>
+            <form action="#" class="bond__form form">
+                <h2 class="form__title">
+                    Мы вам напишем
+                    <br/>через несколько минут
+                </h2>
+                <div class="form__row">
+                    <div class="form__item-row">
+                        <div class="form__item item-input">
+                            <label class="item-input__label">Имя</label>
+                            <input type="text" name="name" placeholder="Имя" class="item-input__input _req">
+                        </div>
+                        <div class="form__item item-input">
+                            <label class="item-input__label">Телефон</label>
+                            <input type="text" name="phone" placeholder="+7 (888) 888-68-88" class="item-input__input _req _obligat tel">
+                        </div>
+                    </div>
+                    <div class="form__item item-input">
+                        <label class="item-input__label">Тип объекта</label>
+                        <input type="text" name="object" placeholder="Тип объекта" class="item-input__input _req _obligat">
+                    </div>
+
+                    <div class="form__item item-input">
+                        <label class="item-input__label">Сообщение</label>
+                        <textarea name="message" placeholder="Напишите Ваши комментарии" class="item-input__input"></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="form__btn">Отправить заявку</button>
+
+                <label class="check-politic">
+                    <input type="checkbox" name="politic" class="check-politic__input _req _obligat">
+                    <span class="check-politic__icon"></span>
+                    <span class="check-politic__text">Я согласен с политикой конфиденциальности и даю согласие на обработку персональных данных.</span>
+                </label>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="popup popup-thanks" data-popup="popup-thanks" data-close-overlay>
+    <div class="popup__wrapper" data-close-overlay>
+        <div class="popup-thanks__content popup__content">
+            <div class="popup-thanks__body popup__body">
+                <!-- <div class="popup-thanks__img">
+                    <img loading="load" src="@img/t-img.png" alt="">
+                </div> -->
+                <div class="popup-thanks__title popup__title">
+                    Получилось!
+                    <br/>Ваша заявка у нас
+                </div>
+                <div class="popup-thanks__text">
+                    Скоро свяжемся, чтобы обсудить
+                    детали поставки
+                </div>
+                <div class="popup-thanks__button connect__button btn button-close black">
+                    Спасибо, жду
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

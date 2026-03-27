@@ -1,0 +1,89 @@
+.exper {
+    &__run {
+        @include adaptiveClamp(padding-top, 135, 60);
+        @include adaptiveClamp(padding-bottom, 135, 60);
+        
+        .running__row {
+            // padding-right: rem(10);
+        }
+        .running__item {
+            padding-right: rem(10);
+            display: flex;
+            @include adaptiveClamp(gap, 18.5, 10);
+            align-items: center;
+            line-height: 120%;
+            letter-spacing: -0.04em;
+            @include adaptiveClamp(font-size, 48, 24);
+            text-transform: uppercase;
+            color: #333;
+
+            span {
+                opacity: 0.69;
+            }
+            svg {
+                @include adaptiveClamp(width, 44, 20);
+                height: auto;
+            }
+        }
+    }
+}
+
+
+.item-exper {
+    position: relative;
+    min-height: calc(100vh - 2.8125rem);
+    // width: 100vh;
+    color: var(--white-color);
+    display: flex;
+    text-align: center;
+
+		&__fon {
+            
+            &::before {
+                background: rgb(0, 0, 0, 0.5);
+                z-index: 1;
+            }
+		}
+
+		&__body {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: rem(20);
+            justify-content: space-between;
+            @include adaptiveClamp(padding-top, 30, 19);
+            @include adaptiveClamp(padding-bottom, 30, 23);
+            @include adaptiveClamp(padding-left, 50, 10);
+            @include adaptiveClamp(padding-right, 50, 10);
+            width: 100%;
+            min-height: calc(100vh - 2.8125rem);
+		}
+
+		&__text {
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            text-transform: uppercase;
+            color: var(--white-color);
+		}
+
+		&__center {
+		}
+
+		&__title {
+            @include adaptiveClamp(margin-bottom, 20, 14);
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            line-height: 120%;
+            @include adaptiveClamp(font-size, 48, 24);
+		}
+
+        .item-serv__row {
+            justify-content: center;
+        }
+
+        .item-serv__item {
+            border-color: rgba(231, 229, 228, 0.2);
+        }
+}

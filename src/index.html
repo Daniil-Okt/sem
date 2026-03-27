@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+  @@include('html/head.html', {
+    'title': 'CЭМСЕРВИС'
+  })
+  <body>
+    <div class="loader">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="wrapper">
+      @@include('html/header.html')
+
+      <main class="page">
+        <div data-observ></div>
+        @@include('html/about.html')
+        @@include('html/prov.html')
+        @@include('html/stab.html')
+        @@include('html/serv.html')
+        @@include('html/exper.html')
+        @@include('html/qual.html')
+        @@include('html/stand.html')
+        @@include('html/arran.html')
+        @@include('html/bond.html')
+        
+      </main>
+
+      @@include('html/footer.html')
+    </div>
+
+    @@include('html/popup-example.html')
+  </body>
+</html>
